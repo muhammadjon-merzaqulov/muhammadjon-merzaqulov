@@ -1,34 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 760 484" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="276" viewBox="0 0 760 276" role="img" aria-labelledby="title desc">
 <title id="title">Repositories by primary language</title>
 <desc id="desc">Primary language counts across 19 public repositories with a detected language.</desc>
 <style>text{font-family:Arial,Helvetica,sans-serif}</style>
-<rect x="1" y="1" width="758" height="482" rx="16" fill="#0b1220" stroke="#26384c"/>
-<text x="30" y="43" fill="#f1f5f9" font-size="25" font-weight="700">Repositories by primary language</text>
-<text x="30" y="72" fill="#a8b7ca" font-size="17" font-weight="400">Repository counts, not code bytes or proficiency</text>
-<text x="30" y="112" fill="#e2e8f0" font-size="20" font-weight="400">Python</text>
-<text x="575" y="112" fill="#a8b7ca" font-size="19" font-weight="400">6  /  31.6%</text>
-<rect x="30" y="122" width="700" height="9" rx="4" fill="#1d2b3d"/>
-<rect x="30" y="122" width="221.05" height="9" rx="4" fill="#34d399"/>
-<text x="30" y="163" fill="#e2e8f0" font-size="20" font-weight="400">HTML</text>
-<text x="575" y="163" fill="#a8b7ca" font-size="19" font-weight="400">5  /  26.3%</text>
-<rect x="30" y="173" width="700" height="9" rx="4" fill="#1d2b3d"/>
-<rect x="30" y="173" width="184.21" height="9" rx="4" fill="#34d399"/>
-<text x="30" y="214" fill="#e2e8f0" font-size="20" font-weight="400">Jupyter Notebook</text>
-<text x="575" y="214" fill="#a8b7ca" font-size="19" font-weight="400">5  /  26.3%</text>
-<rect x="30" y="224" width="700" height="9" rx="4" fill="#1d2b3d"/>
-<rect x="30" y="224" width="184.21" height="9" rx="4" fill="#34d399"/>
-<text x="30" y="265" fill="#e2e8f0" font-size="20" font-weight="400">CSS</text>
-<text x="575" y="265" fill="#a8b7ca" font-size="19" font-weight="400">1  /  5.3%</text>
-<rect x="30" y="275" width="700" height="9" rx="4" fill="#1d2b3d"/>
-<rect x="30" y="275" width="36.84" height="9" rx="4" fill="#34d399"/>
-<text x="30" y="316" fill="#e2e8f0" font-size="20" font-weight="400">PLpgSQL</text>
-<text x="575" y="316" fill="#a8b7ca" font-size="19" font-weight="400">1  /  5.3%</text>
-<rect x="30" y="326" width="700" height="9" rx="4" fill="#1d2b3d"/>
-<rect x="30" y="326" width="36.84" height="9" rx="4" fill="#34d399"/>
-<text x="30" y="367" fill="#e2e8f0" font-size="20" font-weight="400">TypeScript</text>
-<text x="575" y="367" fill="#a8b7ca" font-size="19" font-weight="400">1  /  5.3%</text>
-<rect x="30" y="377" width="700" height="9" rx="4" fill="#1d2b3d"/>
-<rect x="30" y="377" width="36.84" height="9" rx="4" fill="#34d399"/>
-<text x="30" y="442" fill="#a8b7ca" font-size="14" font-weight="400">Share of 19 owned public repos with a GitHub-detected primary language.</text>
-<text x="30" y="464" fill="#a8b7ca" font-size="14" font-weight="400">Forks and repositories without a detected language are excluded.</text>
+<rect x="1" y="1" width="758" height="274" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="36" fill="#f0f6fc" font-size="23" font-weight="700">Languages across public repositories</text>
+<text x="28" y="60" fill="#a8b7ca" font-size="14" font-weight="400">Share of 19 owned public repos with a GitHub-detected primary language.</text>
+<text x="28" y="99" fill="#e2e8f0" font-size="18" font-weight="400">Python</text>
+<text x="272" y="99" fill="#a8b7ca" font-size="17" font-weight="400">31.6%</text>
+<rect x="28" y="110" width="330" height="7" rx="3" fill="#1d2b3d"/>
+<rect x="28" y="110" width="104.21" height="7" rx="3" fill="#38bdf8"/>
+<text x="398" y="99" fill="#e2e8f0" font-size="18" font-weight="400">HTML</text>
+<text x="642" y="99" fill="#a8b7ca" font-size="17" font-weight="400">26.3%</text>
+<rect x="398" y="110" width="330" height="7" rx="3" fill="#1d2b3d"/>
+<rect x="398" y="110" width="86.84" height="7" rx="3" fill="#38bdf8"/>
+<text x="28" y="154" fill="#e2e8f0" font-size="18" font-weight="400">Jupyter Notebook</text>
+<text x="272" y="154" fill="#a8b7ca" font-size="17" font-weight="400">26.3%</text>
+<rect x="28" y="165" width="330" height="7" rx="3" fill="#1d2b3d"/>
+<rect x="28" y="165" width="86.84" height="7" rx="3" fill="#38bdf8"/>
+<text x="398" y="154" fill="#e2e8f0" font-size="18" font-weight="400">CSS</text>
+<text x="642" y="154" fill="#a8b7ca" font-size="17" font-weight="400">5.3%</text>
+<rect x="398" y="165" width="330" height="7" rx="3" fill="#1d2b3d"/>
+<rect x="398" y="165" width="17.37" height="7" rx="3" fill="#38bdf8"/>
+<text x="28" y="209" fill="#e2e8f0" font-size="18" font-weight="400">PLpgSQL</text>
+<text x="272" y="209" fill="#a8b7ca" font-size="17" font-weight="400">5.3%</text>
+<rect x="28" y="220" width="330" height="7" rx="3" fill="#1d2b3d"/>
+<rect x="28" y="220" width="17.37" height="7" rx="3" fill="#38bdf8"/>
+<text x="398" y="209" fill="#e2e8f0" font-size="18" font-weight="400">TypeScript</text>
+<text x="642" y="209" fill="#a8b7ca" font-size="17" font-weight="400">5.3%</text>
+<rect x="398" y="220" width="330" height="7" rx="3" fill="#1d2b3d"/>
+<rect x="398" y="220" width="17.37" height="7" rx="3" fill="#38bdf8"/>
+<text x="28" y="260" fill="#a8b7ca" font-size="13" font-weight="400">Shares count repositories, not code bytes or skill. Forks and undetected languages excluded.</text>
 </svg>
