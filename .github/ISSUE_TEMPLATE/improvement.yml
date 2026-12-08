@@ -1,0 +1,25 @@
+name: Profile improvement
+description: Suggest a specific improvement to the profile or its documentation.
+title: "[Improvement] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What could be improved?
+      description: Name the affected section and explain the visitor's problem.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Explain a focused improvement and how it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How can we verify it?
+      description: List the observable results that would resolve this issue.
+    validations:
+      required: true

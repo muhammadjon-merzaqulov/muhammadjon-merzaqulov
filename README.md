@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="#-selected-projects">Selected projects</a> &nbsp;·&nbsp;
-  <a href="#-toolkit">Toolkit</a> &nbsp;·&nbsp;
-  <a href="#-learning--exploration">Learning</a> &nbsp;·&nbsp;
-  <a href="#-lets-connect">Connect</a>
+  <a href="#selected-projects">Selected projects</a> &nbsp;·&nbsp;
+  <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
+  <a href="#learning">Learning</a> &nbsp;·&nbsp;
+  <a href="#connect">Connect</a>
 </p>
 
 <p align="center">
@@ -37,6 +37,8 @@ I'm Muhammadjon Merzaqulov, a Software Engineer at the Tashkent Branch of MUCTR 
 - **Exploration:** study machine learning and data engineering through notebooks, database exercises, and applied projects.
 
 I enjoy the full journey: understanding a question, preparing the data, exploring the evidence, and presenting something people can use.
+
+<a name="toolkit"></a>
 
 ## 🧰 Toolkit
 
@@ -67,6 +69,8 @@ I enjoy the full journey: understanding a question, preparing the data, explorin
   <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
+
+<a name="selected-projects"></a>
 
 ## ✨ Selected projects
 
@@ -116,7 +120,7 @@ A Django CRM project with modules for contacts, leads, deals, and tasks. Its clo
 
 ### 06 · Applied Machine Learning
 
-**[Applied Models →](https://github.com/muhammadjon-merzaqulov/applied_models)**
+**[Applied Models →](https://github.com/muhammadjon-merzaqulov/applied_models_final)**
 
 Supervised and unsupervised learning notebooks exploring Gen Z health scores and behavior, accompanied by a project report.
 
@@ -143,12 +147,19 @@ Supervised and unsupervised learning notebooks exploring Gen Z health scores and
 3. **Explore the evidence.** Compare trends, segments, and relationships with SQL and Python.
 4. **Make it understandable.** Present findings through readable queries, notebooks, reports, and dashboards.
 
+<a name="learning"></a>
+
 ## 🌱 Learning & exploration
 
 - **Machine learning:** practicing supervised and unsupervised approaches through applied notebooks.
 - **Data engineering:** working through PostgreSQL and data warehouse exercises.
 - **Data visualization:** improving how reports communicate patterns and business questions.
 - **Application infrastructure:** connecting Django applications with databases, task queues, and containers.
+
+## Contributing
+
+Found a broken link or a useful improvement? [Open an issue](https://github.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/issues/new/choose) or read the [contribution guide](https://github.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/blob/main/CONTRIBUTING.md).
+For changes to an application or analysis, please use that project's own repository.
 
 ## 📈 GitHub activity
 
@@ -166,6 +177,8 @@ Supervised and unsupervised learning notebooks exploring Gen Z health scores and
   </p>
   <p align="center"><sub>Live cards are provided by external services and may occasionally be unavailable. Language charts reflect repository contents.</sub></p>
 </details>
+
+<a name="connect"></a>
 
 ## 🤝 Let's connect
 
