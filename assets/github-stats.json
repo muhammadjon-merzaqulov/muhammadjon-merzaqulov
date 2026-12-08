@@ -1,20 +1,20 @@
 {
   "username": "muhammadjon-merzaqulov",
-  "updated_at": "2026-12-08T20:33:25Z",
+  "updated_at": "2026-12-08T20:39:27Z",
   "metrics": {
     "repositories": 21,
     "stars": 27,
     "forks": 1,
-    "pull_requests": 7,
+    "pull_requests": 8,
     "issues": 5,
     "reviewed_prs": 2
   },
   "languages": {
     "Jupyter Notebook": 5,
     "HTML": 5,
-    "CSS": 1,
-    "Python": 5,
+    "Python": 6,
     "TypeScript": 1,
+    "CSS": 1,
     "PLpgSQL": 1
   }
 }
