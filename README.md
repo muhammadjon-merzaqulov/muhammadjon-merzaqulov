@@ -1,202 +1,181 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/main/assets/profile-banner.svg" alt="Muhammadjon Merzaqulov — Data Analytics, Python and Django. From raw data to useful decisions." width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Muhammadjon Merzaqulov — Data Analytics, Python and Django. From raw data to useful decisions." width="100%" />
+</p>
 
-<h1 align="center">Hi, I'm Muhammadjon 👋</h1>
+<h1 align="center">Hi, I'm Muhammadjon</h1>
 
 <p align="center">
   <strong>Software Engineer · Data Analytics · Python &amp; Django</strong><br />
-  Tashkent Branch of MUCTR · Data Analytics student at PDP University<br /><br />
-  I work with data to find patterns, explain business performance, and build useful tools.<br />
-  My projects span SQL analysis, Power BI dashboards, data cleaning, and web applications.
+  Building practical tools and turning data into understandable results.
 </p>
 
 <p align="center">
-  <a href="#selected-projects">Selected projects</a> &nbsp;·&nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
-  <a href="#learning">Learning</a> &nbsp;·&nbsp;
+  <a href="https://muhammadjon.uz">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/muhammadjon-merzaqulov/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://t.me/merzaqulov1">Telegram</a> &nbsp;·&nbsp;
+  <a href="mailto:mail@muhammadjon.uz">Email</a>
+</p>
+
+<p align="center">
+  <a href="#projects">Projects</a> &nbsp;/&nbsp;
+  <a href="#toolkit">Toolkit</a> &nbsp;/&nbsp;
+  <a href="#github-stats">GitHub stats</a> &nbsp;/&nbsp;
+  <a href="#approach">How I work</a> &nbsp;/&nbsp;
   <a href="#connect">Connect</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/muhammadjon-merzaqulov?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_work-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" /></a>
-  <a href="https://t.me/merzaqulov1"><img src="https://img.shields.io/badge/Telegram-0F172A?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Contact me on Telegram" /></a>
-  <a href="mailto:mail@muhammadjon.uz"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email mail@muhammadjon.uz" /></a>
-</p>
-
 ---
 
-## 🧭 About me
+## About me
 
-I'm Muhammadjon Merzaqulov, a Software Engineer at the Tashkent Branch of MUCTR (Mendeleev University of Chemical Technology of Russia) and a Data Analytics student at PDP University. Based in Tashkent, Uzbekistan, I enjoy connecting analytical work with practical software development.
+I'm Muhammadjon Merzaqulov, a Software Engineer at the Tashkent Branch of MUCTR and a Data Analytics student at PDP University, based in Tashkent, Uzbekistan.
 
-- **Data preparation:** clean inconsistent values, handle missing data, standardize formats, and combine datasets with Python, Pandas, and NumPy.
-- **Analysis:** use SQL to investigate sales trends, product performance, profitability, and differences across locations.
-- **Visualization:** build Power BI reports with interactive filters, data relationships, and DAX measures.
-- **Application development:** work with Django and PostgreSQL to build tools with authentication, user roles, and business workflows.
-- **Exploration:** study machine learning and data engineering through notebooks, database exercises, and applied projects.
+My work connects **SQL analysis, Python data preparation, Power BI reporting, and Django applications**. I enjoy the full process: understand the question, prepare the data, examine the evidence, and build something people can use.
 
-I enjoy the full journey: understanding a question, preparing the data, exploring the evidence, and presenting something people can use.
+- **Analyze:** explore sales, business performance, and patterns with SQL and Python.
+- **Explain:** present findings through dashboards, readable notebooks, and project reports.
+- **Build:** connect Django applications with databases, background tasks, and practical workflows.
+- **Improve:** document setup, add focused checks, and use issues and pull requests to track changes.
 
-<a name="toolkit"></a>
+<a name="projects"></a>
 
-## 🧰 Toolkit
+## Selected projects
 
-**Data analysis &amp; business intelligence**
+### 01 · Machine Learning & Data Analytics Portfolio
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="SQL" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter notebooks" />
-</p>
+**[Explore the portfolio →](https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects)**
 
-**Backend &amp; databases**
+A collection of classification, regression, statistical sampling, and data-cleaning projects. Project folders pair Jupyter notebooks with written reports describing datasets, preprocessing decisions, and evaluation results.
 
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-</p>
+`Python` `Scikit-learn` `Pandas` `Statistics` `Jupyter`
 
-**Tools used in application projects**
+[Browse project reports](https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects#master-project-summary) · [Dataset documentation](https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects/blob/main/datasets/README.md) · [Local setup](https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects#local-setup)
 
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker and Docker Compose" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
-  <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-</p>
-
-<a name="selected-projects"></a>
-
-## ✨ Selected projects
-
-### 01 · SQL Sales Analysis
+### 02 · SQL Sales Analysis
 
 **[Truck SQL EDA Project →](https://github.com/muhammadjon-merzaqulov/Truck_SQL_EDA_Project)**
 
-An exploration of a vehicle sales database, covering sales trends, profitable periods, location performance, and top-selling models. The analysis also examines safety ratings, fuel types, and warranty periods.
+SQL exploration of vehicle sales, profit, time periods, locations, and car models. Includes the analysis queries, source CSV files, and a PDF report.
 
-`SQL` `Exploratory Data Analysis` `Business Analysis`
+`SQL` `Exploratory Analysis` `Business Analysis`
 
-[Explore the SQL queries](https://github.com/muhammadjon-merzaqulov/Truck_SQL_EDA_Project/blob/main/Truck_Analysis.sql) · [Read the analysis PDF](https://github.com/muhammadjon-merzaqulov/Truck_SQL_EDA_Project/blob/main/Truck_Analysis_SQL.pdf)
+[Read the SQL](https://github.com/muhammadjon-merzaqulov/Truck_SQL_EDA_Project/blob/main/Truck_Analysis.sql) · [Open the report](https://github.com/muhammadjon-merzaqulov/Truck_SQL_EDA_Project/blob/main/Truck_Analysis_SQL.pdf)
 
-### 02 · BMW Sales Dashboard
+### 03 · BMW Sales Dashboard
 
 **[Car Sales Dashboard →](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard)**
 
-A Power BI report for exploring sales data through interactive visuals, filters, and slicers. Includes data relationships and DAX measures to support deeper analysis.
+A Power BI report with interactive visuals, filters, and DAX measures. The repository includes the PBIX report, its CSV dataset, preview images, and instructions for refreshing a local data source.
 
 `Power BI` `DAX` `Data Visualization`
 
-[View the Power BI project file](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard/blob/main/BMW_sales_dashbord_BI.pbix)
+[Dashboard preview](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard/blob/main/dashboard.png) · [Power BI file](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard/blob/main/BMW_sales_dashbord_BI.pbix) · [Setup guide](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard#readme)
 
-### 03 · Customer Data Cleaning
+### 04 · Customer Data Cleaning
 
 **[NumPy & Pandas Data Cleaning →](https://github.com/muhammadjon-merzaqulov/Numpy-Pandas-Data-Cleaning)**
 
-Preparation and merging of three customer datasets. The project addresses inconsistent names, gender values, ages, emails, and cities, standardizes formats, and handles missing values before combining the data.
+A three-source customer-data cleanup that standardizes names, gender, email, and city values before combining the data and exporting it to SQLite. The local script produces **29,491 cleaned records** from the bundled inputs; a regression test checks execution from another directory and repeat runs.
 
-`Python` `Pandas` `NumPy` `Data Quality`
+`Python` `Pandas` `NumPy` `SQLite` `Data Quality`
 
-### 04 · AttendAI
+[Run the project](https://github.com/muhammadjon-merzaqulov/Numpy-Pandas-Data-Cleaning#run-locally) · [Read the script](https://github.com/muhammadjon-merzaqulov/Numpy-Pandas-Data-Cleaning/blob/main/data_cleaning_project.py) · [Execution test](https://github.com/muhammadjon-merzaqulov/Numpy-Pandas-Data-Cleaning/blob/main/tests/test_local_execution.py)
+
+### 05 · AttendAI
 
 **[Face-Based Attendance System →](https://github.com/muhammadjon-merzaqulov/face-based-attendance-system)**
 
-A Django attendance application that uses DeepFace with ArcFace for face verification. Features separate admin, teacher, and student roles, QR/PIN attendance sessions, and background processing with Celery and Redis. The repository includes a Docker Compose setup with PostgreSQL and Nginx.
+A Django attendance application using DeepFace with ArcFace for face verification. Includes admin, teacher, and student roles, QR/PIN attendance sessions, and background processing with Celery and Redis.
 
 `Django` `Computer Vision` `PostgreSQL` `Celery` `Docker`
 
-### 05 · Containerized CRM
+[Explore the application and setup](https://github.com/muhammadjon-merzaqulov/face-based-attendance-system#readme)
+
+### 06 · Containerized CRM
 
 **[CRM Django Project →](https://github.com/muhammadjon-merzaqulov/CRM-Django-project)**
 
-A Django CRM project with modules for contacts, leads, deals, and tasks. Its cloud computing assignment documents a Docker Compose setup, a separate PostgreSQL service, and persistent database storage.
+A CRM project with contacts, leads, deals, and tasks. Its cloud-computing assignment documents a Docker Compose setup with a separate PostgreSQL service and persistent database storage.
 
 `Python` `Django` `PostgreSQL` `Docker Compose`
 
-### 06 · Applied Machine Learning
-
-**[Applied Models →](https://github.com/muhammadjon-merzaqulov/applied_models_final)**
-
-Supervised and unsupervised learning notebooks exploring Gen Z health scores and behavior, accompanied by a project report.
-
-`Machine Learning` `Jupyter` `Supervised Learning` `Unsupervised Learning`
+[Read the project documentation](https://github.com/muhammadjon-merzaqulov/CRM-Django-project#readme)
 
 <details>
-  <summary><strong>More projects &amp; practice</strong></summary>
+<summary><strong>More projects and practice</strong></summary>
 
-- **[NewEra Cash & Carry](https://github.com/muhammadjon-merzaqulov/NewEra-Cash-Carry)** — a Python and SQLite store management project with customer, admin, and superadmin roles.
-- **[Django Task Application](https://github.com/muhammadjon-merzaqulov/Django_project)** — task management with authentication and task creation, editing, and deletion.
-- **[Django News Website](https://github.com/muhammadjon-merzaqulov/News_Website_django)** — a news application with categorized content and an admin interface.
-- **[Data Engineering Practice](https://github.com/muhammadjon-merzaqulov/pdp-4-data-engineering)** — PostgreSQL exercises, including a banking data warehouse case study.
+- [Applied Models](https://github.com/muhammadjon-merzaqulov/applied_models_final) — supervised regression and unsupervised clustering notebooks, a project report, and estimator compatibility tests. The source workbook is not bundled; reproduction prerequisites are documented.
+- [NewEra Cash & Carry](https://github.com/muhammadjon-merzaqulov/NewEra-Cash-Carry) — Python and SQLite store management with customer, admin, and superadmin roles.
+- [Django Task Application](https://github.com/muhammadjon-merzaqulov/Django_project) — authentication and task creation, editing, and deletion.
+- [Django News Website](https://github.com/muhammadjon-merzaqulov/News_Website_django) — categorized news and an admin interface.
+- [Data Engineering Practice](https://github.com/muhammadjon-merzaqulov/pdp-4-data-engineering) — PostgreSQL and data-warehouse exercises.
 
 </details>
 
-## 🔎 My approach to analysis
+<a name="toolkit"></a>
+
+## Toolkit
+
+**Data & analytics**  
+`Python` · `SQL` · `Pandas` · `NumPy` · `Power BI` · `DAX` · `Jupyter` · `Scikit-learn`
+
+**Applications & databases**  
+`Django` · `PostgreSQL` · `SQLite`
+
+**Tools used in application projects**  
+`Git & GitHub` · `Docker Compose` · `Celery` · `Redis` · `Nginx`
+
+<a name="github-stats"></a>
+
+## GitHub stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/main/assets/analytics-workflow.svg" alt="Analysis workflow: ask a clear question, prepare the data, explore patterns, and communicate the findings." width="100%" />
+  <a href="https://github.com/muhammadjon-merzaqulov?tab=overview">
+    <img src="./assets/github-stats.svg" alt="Public GitHub statistics: repositories, stars received, forks received, pull requests opened, issues opened, and distinct pull requests reviewed. See the dated snapshot for current values." width="100%" />
+  </a>
 </p>
 
-1. **Start with the question.** Define what needs to be understood and which metrics matter.
-2. **Prepare the data.** Check types, missing values, duplicates, and consistency before analysis.
-3. **Explore the evidence.** Compare trends, segments, and relationships with SQL and Python.
-4. **Make it understandable.** Present findings through readable queries, notebooks, reports, and dashboards.
+<p align="center">
+  <a href="https://github.com/muhammadjon-merzaqulov?tab=repositories">
+    <img src="./assets/language-overview.svg" alt="Public repositories grouped by GitHub-detected primary language. Percentages describe repository counts, not code volume or skill level." width="100%" />
+  </a>
+</p>
 
-<a name="learning"></a>
+<sub>Source: GitHub REST API. Cards are stored in this repository and refreshed daily by GitHub Actions. Public, all-time counts; owned repository totals exclude forks. Language shares exclude repositories without a detected primary language. The snapshot timestamp is printed on the activity card. [Data and definitions](assets/github-stats.json) · [Refresh workflow](https://github.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/actions/workflows/update-stats.yml)</sub>
 
-## 🌱 Learning & exploration
+### Collaboration and contributions
 
-- **Machine learning:** practicing supervised and unsupervised approaches through applied notebooks.
-- **Data engineering:** working through PostgreSQL and data warehouse exercises.
-- **Data visualization:** improving how reports communicate patterns and business questions.
-- **Application infrastructure:** connecting Django applications with databases, task queues, and containers.
+[Contribution calendar](https://github.com/muhammadjon-merzaqulov?tab=overview) · [Issues opened](https://github.com/issues?q=is%3Aissue%20is%3Apublic%20author%3Amuhammadjon-merzaqulov) · [Pull requests](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3Amuhammadjon-merzaqulov) · [Submitted reviews](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20reviewed-by%3Amuhammadjon-merzaqulov) · [Achievements](https://github.com/muhammadjon-merzaqulov?tab=achievements)
 
-## Contributing
+Recent improvements: [local data-cleaning execution](https://github.com/muhammadjon-merzaqulov/Numpy-Pandas-Data-Cleaning/pull/2), [notebook estimator compatibility](https://github.com/muhammadjon-merzaqulov/applied_models_final/pull/2), [portfolio setup](https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects/pull/2), and [Power BI instructions](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard/pull/2).
 
-Found a broken link or a useful improvement? [Open an issue](https://github.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/issues/new/choose) or read the [contribution guide](https://github.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/blob/main/CONTRIBUTING.md).
-For changes to an application or analysis, please use that project's own repository.
+<a name="approach"></a>
 
-## 📈 GitHub activity
+## How I work
 
-[Browse my repositories](https://github.com/muhammadjon-merzaqulov?tab=repositories) · [View my contribution history](https://github.com/muhammadjon-merzaqulov?tab=overview)
+<p align="center">
+  <img src="./assets/analytics-workflow.svg" alt="Ask a clear question, prepare the data, explore patterns, and communicate the findings." width="100%" />
+</p>
 
-**Collaboration history:** [Issues opened](https://github.com/issues?q=is%3Aissue%20author%3Amuhammadjon-merzaqulov) · [Pull requests](https://github.com/pulls?q=is%3Apr%20author%3Amuhammadjon-merzaqulov) · [Submitted reviews](https://github.com/pulls?q=is%3Apr%20reviewed-by%3Amuhammadjon-merzaqulov)
+1. **Define the question.** Identify the decision, the audience, and the metrics that matter.
+2. **Check the data.** Examine types, missing values, duplicates, and consistency.
+3. **Explore and validate.** Compare trends, review assumptions, and test the behavior being changed.
+4. **Make it usable.** Write clear documentation and present findings through reports, dashboards, or applications.
 
-Recent improvements include [local customer-data cleaning](https://github.com/muhammadjon-merzaqulov/Numpy-Pandas-Data-Cleaning/pull/2), [notebook estimator compatibility](https://github.com/muhammadjon-merzaqulov/applied_models_final/pull/2), [portfolio setup](https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects/pull/2), and [Power BI setup and previews](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard/pull/2).
+I'm continuing to develop my skills in machine learning, data engineering, clearer visual communication, and application infrastructure.
 
+### Contribute
 
-<details>
-  <summary><strong>Show live statistics &amp; contribution graph</strong></summary>
-  <br />
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=muhammadjon-merzaqulov&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=34D399&rank_icon=github" alt="Muhammadjon's GitHub statistics" width="49%" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadjon-merzaqulov&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" alt="Languages represented in public repositories" width="49%" />
-  </p>
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadjon-merzaqulov&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=34D399&area=true&hide_border=true" alt="Public GitHub contribution activity graph" width="100%" />
-  </p>
-  <p align="center"><sub>Live cards are provided by external services and may occasionally be unavailable. Language charts reflect repository contents.</sub></p>
-</details>
+Found a broken profile link or an improvement? [Open an issue](https://github.com/muhammadjon-merzaqulov/muhammadjon-merzaqulov/issues/new/choose) or read the [contribution guide](CONTRIBUTING.md). For an application or analysis change, use the relevant project's own repository.
 
 <a name="connect"></a>
 
-## 🤝 Let's connect
+## Let's connect
 
-Interested in data analysis, dashboards, Python, or Django? Feel free to reach out about a project or an idea.
+Interested in data analysis, dashboards, Python, or Django? Reach out about a project or an idea.
 
-- **Email:** [mail@muhammadjon.uz](mailto:mail@muhammadjon.uz)
-- **Telegram:** [@merzaqulov1](https://t.me/merzaqulov1)
-- **LinkedIn:** [Muhammadjon Merzaqulov](https://www.linkedin.com/in/muhammadjon-merzaqulov/)
-- **LeetCode:** [muhammadjon-merzaqulov](https://leetcode.com/u/muhammadjon-merzaqulov/)
+[Portfolio](https://muhammadjon.uz) · [LinkedIn](https://www.linkedin.com/in/muhammadjon-merzaqulov/) · [Telegram](https://t.me/merzaqulov1) · [Email](mailto:mail@muhammadjon.uz) · [LeetCode](https://leetcode.com/u/muhammadjon-merzaqulov/)
 
 ---
 
-<p align="center">
-  <strong>From raw data to useful decisions.</strong><br />
-  <sub>Thanks for visiting — explore the projects, read the analysis, and follow along.</sub>
-</p>
+<p align="center"><strong>From raw data to useful decisions.</strong></p>

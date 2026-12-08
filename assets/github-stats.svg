@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="466" viewBox="0 0 760 466" role="img" aria-labelledby="title desc">
+<title id="title">GitHub public activity</title>
+<desc id="desc">Public repositories: 21; Stars received: 27; Forks received: 1; Pull requests opened: 7; Issues opened: 5; Pull requests reviewed: 2. All-time public data.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect x="1" y="1" width="758" height="464" rx="16" fill="#0b1220" stroke="#26384c"/>
+<text x="30" y="43" fill="#f1f5f9" font-size="25" font-weight="700">GitHub public activity</text>
+<text x="30" y="72" fill="#a8b7ca" font-size="16" font-weight="400">All-time activity  /  github.com/muhammadjon-merzaqulov</text>
+<text x="30" y="123" fill="#38bdf8" font-size="39" font-weight="700">21</text>
+<text x="30" y="153" fill="#a8b7ca" font-size="20" font-weight="400">Public repositories</text>
+<text x="395" y="123" fill="#38bdf8" font-size="39" font-weight="700">27</text>
+<text x="395" y="153" fill="#a8b7ca" font-size="20" font-weight="400">Stars received</text>
+<text x="30" y="218" fill="#38bdf8" font-size="39" font-weight="700">1</text>
+<text x="30" y="248" fill="#a8b7ca" font-size="20" font-weight="400">Forks received</text>
+<text x="395" y="218" fill="#38bdf8" font-size="39" font-weight="700">7</text>
+<text x="395" y="248" fill="#a8b7ca" font-size="20" font-weight="400">Pull requests opened</text>
+<text x="30" y="313" fill="#38bdf8" font-size="39" font-weight="700">5</text>
+<text x="30" y="343" fill="#a8b7ca" font-size="20" font-weight="400">Issues opened</text>
+<text x="395" y="313" fill="#38bdf8" font-size="39" font-weight="700">2</text>
+<text x="395" y="343" fill="#a8b7ca" font-size="20" font-weight="400">Pull requests reviewed</text>
+<text x="30" y="389" fill="#a8b7ca" font-size="14" font-weight="400">Repos, stars and forks: owned public repositories; forks excluded.</text>
+<text x="30" y="411" fill="#a8b7ca" font-size="14" font-weight="400">PRs reviewed counts distinct PRs, not individual review submissions.</text>
+<text x="30" y="440" fill="#a8b7ca" font-size="14" font-weight="400">Updated: 2026-12-08 20:33:25 UTC</text>
+</svg>
