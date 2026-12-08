@@ -165,6 +165,11 @@ For changes to an application or analysis, please use that project's own reposit
 
 [Browse my repositories](https://github.com/muhammadjon-merzaqulov?tab=repositories) · [View my contribution history](https://github.com/muhammadjon-merzaqulov?tab=overview)
 
+**Collaboration history:** [Issues opened](https://github.com/issues?q=is%3Aissue%20author%3Amuhammadjon-merzaqulov) · [Pull requests](https://github.com/pulls?q=is%3Apr%20author%3Amuhammadjon-merzaqulov) · [Submitted reviews](https://github.com/pulls?q=is%3Apr%20reviewed-by%3Amuhammadjon-merzaqulov)
+
+Recent improvements include [local customer-data cleaning](https://github.com/muhammadjon-merzaqulov/Numpy-Pandas-Data-Cleaning/pull/2), [notebook estimator compatibility](https://github.com/muhammadjon-merzaqulov/applied_models_final/pull/2), [portfolio setup](https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects/pull/2), and [Power BI setup and previews](https://github.com/muhammadjon-merzaqulov/Car_Sales_Dashboard/pull/2).
+
+
 <details>
   <summary><strong>Show live statistics &amp; contribution graph</strong></summary>
   <br />
