@@ -1,0 +1,32 @@
+name: Profile problem
+description: Report a verified broken link, rendering problem, or inaccurate description.
+title: "[Profile] "
+body:
+  - type: markdown
+    attributes:
+      value: "For application or analysis bugs, open an issue in the relevant project's repository. Search existing issues before submitting."
+  - type: input
+    id: page
+    attributes:
+      label: Affected page or link
+      description: Paste the public URL and name the profile section.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happens?
+      description: Describe the verified problem and the steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Add the correct destination or a screenshot if useful. Remove private information.
