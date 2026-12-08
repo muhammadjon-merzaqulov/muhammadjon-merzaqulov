@@ -110,24 +110,24 @@ def frame(title, description, height):
         f'<desc id="desc">{escape(description)}</desc>',
         '<style>text{font-family:Arial,Helvetica,sans-serif}</style>',
         f'<rect x="1" y="1" width="758" height="{height - 2}" rx="16" '
-        'fill="#0b1220" stroke="#26384c"/>',
+        'fill="#0d1117" stroke="#30363d"/>',
     ]
 
 
 def stats_svg(data):
     metrics = data["metrics"]
     summary = "; ".join(f"{label}: {metrics[key]}" for key, label in METRICS)
-    parts = frame("GitHub public activity", summary + ". All-time public data.", 466)
-    parts += [text(30, 43, "GitHub public activity", 25, "#f1f5f9", 700),
-              text(30, 72, "All-time activity  /  github.com/" + data["username"], 16)]
+    parts = frame("GitHub at a glance", summary + ". All-time public data.", 312)
+    parts += [text(28, 38, "GitHub at a glance", 25, "#f0f6fc", 700),
+              text(28, 63, "Updated: " + data["updated_at"].replace("T", " ").replace("Z", " UTC"), 14),
+              '<path d="M28 81H732M263 98V254M508 98V254M28 171H732" stroke="#26384c"/>']
     for index, (key, label) in enumerate(METRICS):
-        x = 30 + (index % 2) * 365
-        y = 123 + (index // 2) * 95
-        parts += [text(x, y, f"{metrics[key]:,}", 39, "#38bdf8", 700),
-                  text(x, y + 30, label, 20)]
-    parts += [text(30, 389, "Repos, stars and forks: owned public repositories; forks excluded.", 14),
-              text(30, 411, "PRs reviewed counts distinct PRs, not individual review submissions.", 14),
-              text(30, 440, "Updated: " + data["updated_at"].replace("T", " ").replace("Z", " UTC"), 14),
+        x = 28 + (index % 3) * 245
+        y = 125 + (index // 3) * 96
+        parts += [text(x, y, f"{metrics[key]:,}", 36, "#3fb950", 700),
+                  text(x, y + 29, label, 17)]
+    parts += [text(28, 283, "All-time public data. Repository totals exclude forks.", 13),
+              text(28, 302, "PRs reviewed counts distinct PRs, not individual review submissions.", 13),
               "</svg>"]
     return "\n".join(parts) + "\n"
 
@@ -140,21 +140,21 @@ def languages_svg(data):
     if len(languages) > 6:
         shown.append(("Other", sum(count for _, count in languages[5:])))
     total = sum(data["languages"].values())
-    height = 178 + len(shown) * 51
+    height = 111 + ((len(shown) + 1) // 2) * 55
     parts = frame("Repositories by primary language",
                   f"Primary language counts across {total} public repositories with a detected language.", height)
-    parts += [text(30, 43, "Repositories by primary language", 25, "#f1f5f9", 700),
-              text(30, 72, "Repository counts, not code bytes or proficiency", 17)]
+    parts += [text(28, 36, "Languages across public repositories", 23, "#f0f6fc", 700),
+              text(28, 60, f"Share of {total} owned public repos with a GitHub-detected primary language.", 14)]
     for index, (name, count) in enumerate(shown):
-        y = 112 + index * 51
+        x = 28 + (index % 2) * 370
+        y = 99 + (index // 2) * 55
         percent = count / total * 100
-        parts += [text(30, y, name, 20, "#e2e8f0"),
-                  text(575, y, f"{count}  /  {percent:.1f}%", 19),
-                  f'<rect x="30" y="{y + 10}" width="700" height="9" rx="4" fill="#1d2b3d"/>',
-                  f'<rect x="30" y="{y + 10}" width="{700 * count / total:.2f}" '
-                  'height="9" rx="4" fill="#34d399"/>']
-    parts += [text(30, height - 42, f"Share of {total} owned public repos with a GitHub-detected primary language.", 14),
-              text(30, height - 20, "Forks and repositories without a detected language are excluded.", 14),
+        parts += [text(x, y, name, 18, "#e2e8f0"),
+                  text(x + 244, y, f"{percent:.1f}%", 17),
+                  f'<rect x="{x}" y="{y + 11}" width="330" height="7" rx="3" fill="#1d2b3d"/>',
+                  f'<rect x="{x}" y="{y + 11}" width="{330 * count / total:.2f}" '
+                  'height="7" rx="3" fill="#38bdf8"/>']
+    parts += [text(28, height - 16, "Shares count repositories, not code bytes or skill. Forks and undetected languages excluded.", 13),
               "</svg>"]
     return "\n".join(parts) + "\n"
 
